@@ -439,11 +439,13 @@ export interface LegalDocument {
 
 const CONTACT_EMAIL = "hoangduykhanh21@gmail.com";
 const LAST_UPDATED = "17/07/2026";
+/** The day this version of the privacy policy goes online. */
+const PRIVACY_LAST_UPDATED = "25/12/2026";
 
 export const privacyPolicy: LegalDocument = {
   slug: "privacy",
   title: "Chính sách quyền riêng tư",
-  lastUpdated: LAST_UPDATED,
+  lastUpdated: PRIVACY_LAST_UPDATED,
   contactEmail: CONTACT_EMAIL,
   intro:
     "Zira tôn trọng quyền riêng tư của bạn. Chính sách này giải thích chúng tôi thu thập, sử dụng, lưu trữ và bảo vệ dữ liệu cá nhân của bạn như thế nào khi bạn dùng Zira trên Zalo Mini App, Telegram Mini App hoặc trình duyệt.",
@@ -453,6 +455,7 @@ export const privacyPolicy: LegalDocument = {
       paragraphs: [
         "Thông tin tài khoản: mã định danh từ nền tảng bạn đăng nhập (Zalo hoặc Telegram), tên hiển thị, ảnh đại diện và ngôn ngữ. Chúng tôi không lưu mật khẩu của bạn.",
         "Nội dung bạn tạo: dự án, nhiệm vụ, sprint, ghi chú, sự kiện lịch, bản vẽ, tệp đính kèm và bình luận.",
+        "Ghi âm: ghi âm bạn đưa vào ghi chú được lưu như một tệp đính kèm. Ghi âm để nhập bằng giọng nói chỉ dùng để nhận ra lời nói và không được lưu lại.",
         "Dữ liệu sử dụng và thiết bị: các thao tác trong ứng dụng, loại thiết bị và múi giờ, được dùng để vận hành và cải thiện dịch vụ.",
       ],
     },
@@ -468,8 +471,11 @@ export const privacyPolicy: LegalDocument = {
       heading: "3. Chia sẻ dữ liệu",
       paragraphs: [
         "Trong nhóm của bạn: nội dung bạn tạo trong một dự án được chia sẻ với các thành viên của dự án đó.",
+        "Ghi chú bạn chia sẻ: những người bạn chia sẻ thấy ghi chú và các bình luận trong đó. Người chỉ có liên kết công khai thấy ghi chú, không thấy bình luận.",
         "Nhà cung cấp hạ tầng: chúng tôi dùng dịch vụ lưu trữ và cơ sở dữ liệu để vận hành Zira; các bên này chỉ xử lý dữ liệu theo chỉ dẫn của chúng tôi.",
         "Nền tảng nhắn tin: khi bạn kết nối bot Zalo/Telegram, thông báo được gửi qua nền tảng tương ứng.",
+        "Nhà cung cấp AI: chỉ khi bạn dùng một tính năng AI (tạo nhanh bằng AI, trợ lý AI, trợ giúp viết, chuyển ghi âm thành chữ), phần văn bản hoặc ghi âm cần cho việc đó được gửi đến OpenAI để xử lý, có thể ở ngoài Việt Nam. Nếu trong ghi âm có giọng của người khác, hãy hỏi ý kiến họ trước.",
+        "Xem trước liên kết: khi một ghi chú có liên kết đứng riêng một dòng, máy chủ của Zira mở trang web đó để lấy tiêu đề và ảnh. Trang web không biết ai đang xem ghi chú.",
       ],
     },
     {
