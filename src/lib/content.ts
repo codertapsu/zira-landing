@@ -456,7 +456,7 @@ export const privacyPolicy: LegalDocument = {
         "Thông tin tài khoản: mã định danh từ nền tảng bạn đăng nhập (Zalo hoặc Telegram), tên hiển thị, ảnh đại diện và ngôn ngữ. Chúng tôi không lưu mật khẩu của bạn.",
         "Nội dung bạn tạo: dự án, nhiệm vụ, sprint, ghi chú, sự kiện lịch, bản vẽ, tệp đính kèm và bình luận.",
         "Ghi âm: ghi âm bạn đưa vào ghi chú được lưu như một tệp đính kèm. Ghi âm để nhập bằng giọng nói chỉ dùng để nhận ra lời nói và không được lưu lại. Khi bạn nhập bằng giọng nói, một số trình duyệt gửi âm thanh đến dịch vụ nhận dạng lời nói của hãng làm ra trình duyệt đó.",
-        "Dữ liệu sử dụng và thiết bị: các thao tác trong ứng dụng, loại thiết bị và múi giờ, được dùng để vận hành và cải thiện dịch vụ.",
+        "Dữ liệu sử dụng và thiết bị: các thao tác trong ứng dụng, bạn mở Zira từ đâu (ví dụ từ một đường liên kết hoặc một lời mời), loại thiết bị và múi giờ, được dùng để vận hành và cải thiện dịch vụ.",
       ],
     },
     {
